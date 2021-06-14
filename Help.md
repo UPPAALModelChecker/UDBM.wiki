@@ -33,9 +33,4 @@ You need to add -DENABLE_MONITOR to enable an efficient memory leak checker for 
 
 # Contact Information
 
-If you have comments or questions on the DBM library you can contact [Alexandre David](http://www.cs.aau.dk/~adavid) who is currently maintaining the library and Ruby binding.
-
-If you have any questions on Python binding, please contact [Peter Bulychev](http://www.cs.aau.dk/~pbulychev)
-
-You are welcome to contact the UPPAAL team in [Uppsala](http://www.it.uu.se/research/group/darts/people/) or [Aalborg](http://www.cs.aau.dk/research/FS/). Please visit also the [UPPAAL homepage](http://www.uppaal.org) for more information on UPPAAL and its public mailing list. The public mailing list is a live discussion forum with users of UPPAAL. You are welcome to join this list where all new releases are announced.
-
+If you have comments or questions on the DBM library you can contact the UPPAAL development team, see https://uppaal.org/contact/ for details. 
