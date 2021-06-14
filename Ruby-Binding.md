@@ -89,27 +89,18 @@ irb(main):013:0>`</td>
 And you obtain magically these under different views:
 
 <table cellpadding="5" border="0">
-
 <tbody>
-
 <tr>
-
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xy.jpg"/></td>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xz.jpg"/></td>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_yz.jpg"/></td>
-
 </tr>
-
 <tr>
-
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xy.jpg"/></td>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xz.jpg"/></td>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_yz.jpg"/></td>
-
 </tr>
-
 </tbody>
-
 </table>
 
 Hmm, nice with color blending, isn't it? But wait, our sets changed or what? Let's have a look at them again:
@@ -132,21 +123,13 @@ irb(main):016:0>
 The graphical representation gets automagically updated to these, by the way :). The colors are blended, which is more useful to distinguish sets that partially overlap with each other.
 
 <table cellpadding="5" border="0">
-
 <tbody>
-
 <tr>
-
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg"/></td>
-
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg"/></td>
-
 <<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
-
 </tr>
-
 </tbody>
-
 </table>
 
 All right, let's change the view, do a projection (reset to 1), and up again.
