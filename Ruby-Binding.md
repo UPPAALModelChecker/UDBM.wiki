@@ -94,21 +94,17 @@ And you obtain magically these under different views:
 
 <tr>
 
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/a_xy.jpg)</td>
-
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/a_xz.jpg)</td>
-
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/a_yz.jpg)</td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xy.jpg"/></td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xz.jpg"/></td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_yz.jpg"/></td>
 
 </tr>
 
 <tr>
 
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/b_xy.jpg)</td>
-
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/b_xz.jpg)</td>
-
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/b_yz.jpg)</td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xy.jpg"/></td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xz.jpg"/></td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_yz.jpg"/></td>
 
 </tr>
 
@@ -141,11 +137,11 @@ The graphical representation gets automagically updated to these, by the way :).
 
 <tr>
 
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg)</td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg"/></td>
 
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg)</td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg"/></td>
 
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg)</td>
+<<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
 
 </tr>
 
@@ -166,9 +162,9 @@ irb(main):018:0>`</td>
 <table cellpadding="5" border="0">
 <tbody>
 <tr>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yx.jpg)</td>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yz.jpg)</td>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_zx.jpg)</td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yx.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_zx.jpg"/></td>
 </tr>
 </tbody>
 </table>
@@ -184,9 +180,9 @@ irb(main):019:0>`</td>
 <table cellpadding="5" border="0">
 <tbody>
 <tr>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yx.jpg)</td>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yz.jpg)</td>
-<td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_zx.jpg)</td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yx.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_zx.jpg"/></td>
 </tr>
 </tbody>
 </table>
