@@ -9,6 +9,12 @@
   * Current <br/>
     The DBM library is based on the latest internal development version of UPPAAL, containing the latest performance and language improvements.
 
+### Download
+  * [UDBM on Github](https://github.com/UPPAALModelChecker/UDBM)
+  * [Download version 2.0.8](https://www.it.uu.se/research/group/darts/uppaal/download/registration.php?id=3&subid=0)
+
+  * [Work-in-progress manual](http://people.cs.aau.dk/~adavid/UDBM/manual-061023.pdf) (Last updated 2006-10-23)
+
 ### References
 
 *   [dill89] David L. Dill. _Timing Assumptions and Verification of Finite-State Concurrent Systems._ LNCS 407\. Springer Berlin 1989, pp 197-212.
