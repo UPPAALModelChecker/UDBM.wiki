@@ -127,7 +127,7 @@ The graphical representation gets automagically updated to these, by the way :).
 <tr>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg"/></td>
 <img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg"/></td>
-<<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
+<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
 </tr>
 </tbody>
 </table>
