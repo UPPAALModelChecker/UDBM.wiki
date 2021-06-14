@@ -33,20 +33,10 @@ Please follow the steps given on [this page](http://ruby-gnome2.sourceforge.jp/h
 
 Now that you've installed painlessly Ruby and this binding (plus Gtk and Glade for Windows), you want to try it quickly. Let's get started. Fire **irb**, the Ruby interpreter.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`prompt>_irb_  
-> irb(main):001:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+`prompt>_irb_  
+irb(main):001:0>`
+```
 
 Let's try the most user friendly access, via sets. Of course we want the Gtk module loaded in too, and we include the module in the top-level, which is like using the namespace.
 
