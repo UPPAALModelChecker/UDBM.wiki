@@ -2,6 +2,13 @@
 
 <acronym title="Difference Bound Matrix">DBM</acronym>s [dill89, rokicki93, lpw:fct95, bengtsson02] are efficient data structures to represent clock constraints in timed automata [ad90]. They are used in UPPAAL [lpy97, [by04](materials/by04-bookchapter.pdf), bdl04] as the core data structure to represent time. The library features all the common operations such as up (delay, or future), down (past), general updates, different extrapolation functions, etc.. on DBMs and federations. The library also supports subtractions. The API is in C and C++. The C++ part uses active clocks and hides (to some extent) memory management.
 
+  * Reliable
+    The DBM library has an extensive test suite with an extra alternative implementation of the algorithms. This implementation has also been tested on countless case studies.
+  * Performant
+    The DBM library is the fruit of many years of development of UPPAAL, bringing to the mainstream efficient algorithms to manipulate DBMs. The API is available in C and C++.
+  * Current
+    The DBM library is based on the latest internal development version of UPPAAL, containing the latest performance and language improvements.
+
 ### References
 
 *   [dill89] David L. Dill. _Timing Assumptions and Verification of Finite-State Concurrent Systems._ LNCS 407\. Springer Berlin 1989, pp 197-212.
