@@ -34,99 +34,57 @@ Please follow the steps given on [this page](http://ruby-gnome2.sourceforge.jp/h
 Now that you've installed painlessly Ruby and this binding (plus Gtk and Glade for Windows), you want to try it quickly. Let's get started. Fire **irb**, the Ruby interpreter.
 
 ```
-`prompt>_irb_  
-irb(main):001:0>`
+prompt>_irb_  
+irb(main):001:0>
 ```
 
 Let's try the most user friendly access, via sets. Of course we want the Gtk module loaded in too, and we include the module in the top-level, which is like using the namespace.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):001:0> _require 'udbm-sys'_  
-> => true  
-> irb(main):002:0> _require 'udbm-gtk'_  
-> => true  
-> irb(main):003:0> _include UDBM_  
-> => Object  
-> irb(main):004:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):001:0> _require 'udbm-sys'_  
+=> true  
+irb(main):002:0> _require 'udbm-gtk'_  
+=> true  
+irb(main):003:0> _include UDBM_  
+=> Object  
+irb(main):004:0>`
+```
 
 Declare a context within which our clocks will exist, say context named 'C' with clocks x, y, and z. Notice that 'c' is the ruby variable holding a reference to our named context. Let's check our clocks.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):004:0> _c=Context.create('C',:x,:y,:z)_  
-> => #<UDBM::Context_C {C.x,C.y,C.z}>  
-> irb(main):005:0> _c.x_  
-> => #<UDBM::Context::Clock C.x>  
-> irb(main):006:0> _c.y_  
-> => #<UDBM::Context::Clock C.y>  
-> irb(main):007:0> _c.z_  
-> => #<UDBM::Context::Clock C.z>  
-> irb(main):008:0>  
-> `</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):004:0> _c=Context.create('C',:x,:y,:z)_  
+=> #<UDBM::Context_C {C.x,C.y,C.z}>  
+irb(main):005:0> _c.x_  
+=> #<UDBM::Context::Clock C.x>  
+irb(main):006:0> _c.y_  
+=> #<UDBM::Context::Clock C.y>  
+irb(main):007:0> _c.z_  
+=> #<UDBM::Context::Clock C.z>  
+irb(main):008:0>  
+```
 
 It would have been clearer to use the same variable names. We can fix this easily. Let's declare two sets with constraints on our clocks.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):008:0> _C=c_  
-> => #<UDBM::Context_C {C.x,C.y,C.z}>  
-> irb(main):009:0> _a=(C.x>C.y)&(C.z<4)&(C.y<3)_  
-> => #<UDBM::Context_C::Set_C (((C.x>C.y)&(C.z<4))&(C.y<3))>  
-> irb(main):010:0> _b=a&((C.x<2)|(C.x>=3))_  
-> => #<UDBM::Context_C::Set_C ((((C.x>C.y)&(C.z<4))&(C.y<3))&((C.x<2)|(C.x>=3)))>  
-> irb(main):011:0>  
-> `</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):008:0> _C=c_  
+=> #<UDBM::Context_C {C.x,C.y,C.z}>  
+irb(main):009:0> _a=(C.x>C.y)&(C.z<4)&(C.y<3)_  
+=> #<UDBM::Context_C::Set_C (((C.x>C.y)&(C.z<4))&(C.y<3))>  
+irb(main):010:0> _b=a&((C.x<2)|(C.x>=3))_  
+=> #<UDBM::Context_C::Set_C ((((C.x>C.y)&(C.z<4))&(C.y<3))&((C.x<2)|(C.x>=3)))>  
+irb(main):011:0>  
+```
 
 You want to see these sets, don't you?
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):011:0> _a.show('a')_  
-> => #<UDBM::Context_C::Set_C (C.y<3 & C.y-C.x<0 & C.z<4)>  
-> irb(main):012:0> _b.show('b')_  
-> => #<UDBM::Context_C::Set_C (3<=C.x & C.y<3 & C.z<4)|(C.x<2 & C.y-C.x<0 & C.z<4)>  
-> irb(main):013:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):011:0> _a.show('a')_  
+=> #<UDBM::Context_C::Set_C (C.y<3 & C.y-C.x<0 & C.z<4)>  
+irb(main):012:0> _b.show('b')_  
+=> #<UDBM::Context_C::Set_C (3<=C.x & C.y<3 & C.z<4)|(C.x<2 & C.y-C.x<0 & C.z<4)>  
+irb(main):013:0>`</td>
+```
 
 And you obtain magically these under different views:
 
@@ -159,42 +117,21 @@ And you obtain magically these under different views:
 </table>
 
 Hmm, nice with color blending, isn't it? But wait, our sets changed or what? Let's have a look at them again:
-
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):013:0> _a_  
-> => #<UDBM::Context_C::Set_C (C.y<3 & C.y-C.x<0 & C.z<4)>  
-> irb(main):014:0> _b_  
-> => #<UDBM::Context_C::Set_C (3<=C.x & C.y<3 & C.z<4)|(C.x<2 & C.y-C.x<0 & C.z<4)>  
-> irb(main):015:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):013:0> _a_  
+=> #<UDBM::Context_C::Set_C (C.y<3 & C.y-C.x<0 & C.z<4)>  
+irb(main):014:0> _b_  
+=> #<UDBM::Context_C::Set_C (3<=C.x & C.y<3 & C.z<4)|(C.x<2 & C.y-C.x<0 & C.z<4)>  
+irb(main):015:0>`</td>
+```
 
 They look slightly different but they correspond to what we asked for. Actually, the library does lazy evaluation whenever possible. The first declaration gave dummy formulas and asking to show the sets evaluates them. Notice the slight bold borders that correspond to non strict constraints. Well, let's play with 'b' now.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):015:0> _b.up!_  
-> = > #<UDBM::Context_C::Set_C (3<=C.x & C.y-C.x<0 & C.y-C.z<3 & C.z-C.x<1 & C.z-C.y<4)|(C.x-C.y<2 & C.x-C.z<2 & C.y-C.x<0 & C.z-C.y<4)>  
-> irb(main):016:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):015:0> _b.up!_  
+= > #<UDBM::Context_C::Set_C (3<=C.x & C.y-C.x<0 & C.y-C.z<3 & C.z-C.x<1 & C.z-C.y<4)|(C.x-C.y<2 & C.x-C.z<2 & C.y-C.x<0 & C.z-C.y<4)>  
+irb(main):016:0>
+```
 
 The graphical representation gets automagically updated to these, by the way :). The colors are blended, which is more useful to distinguish sets that partially overlap with each other.
 
@@ -218,76 +155,39 @@ The graphical representation gets automagically updated to these, by the way :).
 
 All right, let's change the view, do a projection (reset to 1), and up again.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):016:0> _b.x=1_  
-> => 1  
-> irb(main):017:0> _b.up!_  
-> => #<UDBM::Context_C::Set_C (1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<3 & C.z-C.y<4)|(1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<2 & C.z-C.y<4)>  
-> irb(main):018:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):016:0> _b.x=1_  
+=> 1  
+irb(main):017:0> _b.up!_  
+=> #<UDBM::Context_C::Set_C (1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<3 & C.z-C.y<4)|(1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<2 & C.z-C.y<4)>  
+irb(main):018:0>`</td>
+```
 
 <table cellpadding="5" border="0">
-
 <tbody>
-
 <tr>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yx.jpg)</td>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_yz.jpg)</td>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/up2_b_zx.jpg)</td>
-
 </tr>
-
 </tbody>
-
 </table>
 
 Aha! We could simplify this to one set (notice the overlapping color orange instead of pink). Let's reduce this.
 
-> <table bgcolor="#efefff">
-> 
-> <tbody>
-> 
-> <tr>
-> 
-> <td>`irb(main):018:0> _b.reduce!_  
-> => #<UDBM::Context_C::Set_C (1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<3 & C.z-C.y<4)>  
-> irb(main):019:0>`</td>
-> 
-> </tr>
-> 
-> </tbody>
-> 
-> </table>
+```
+irb(main):018:0> _b.reduce!_  
+=> #<UDBM::Context_C::Set_C (1<=C.x & C.x-C.y<=1 & C.x-C.z<=1 & C.y-C.z<3 & C.z-C.y<4)>  
+irb(main):019:0>`</td>
+```
 
 <table cellpadding="5" border="0">
-
 <tbody>
-
 <tr>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yx.jpg)</td>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_yz.jpg)</td>
-
 <td>![](http://people.cs.aau.dk/~adavid/UDBM/images/upr_b_zx.jpg)</td>
-
 </tr>
-
 </tbody>
-
 </table>
-
 </div>
