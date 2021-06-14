@@ -91,14 +91,14 @@ And you obtain magically these under different views:
 <table cellpadding="5" border="0">
 <tbody>
 <tr>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xy.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xz.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_yz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xy.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_xz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/a_yz.jpg"/></td>
 </tr>
 <tr>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xy.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xz.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_yz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xy.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_xz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/b_yz.jpg"/></td>
 </tr>
 </tbody>
 </table>
@@ -125,9 +125,9 @@ The graphical representation gets automagically updated to these, by the way :).
 <table cellpadding="5" border="0">
 <tbody>
 <tr>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg"/></td>
-<img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xy.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_xz.jpg"/></td>
+<td><img src="http://people.cs.aau.dk/~adavid/UDBM/images/up_b_yz.jpg"/></td>
 </tr>
 </tbody>
 </table>
