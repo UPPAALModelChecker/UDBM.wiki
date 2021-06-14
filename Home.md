@@ -6,7 +6,7 @@
     The DBM library has an extensive test suite with an extra alternative implementation of the algorithms. This implementation has also been tested on countless case studies.
   * Performant
     The DBM library is the fruit of many years of development of UPPAAL, bringing to the mainstream efficient algorithms to manipulate DBMs. The API is available in C and C++.
-  * Current
+  * Current \\
     The DBM library is based on the latest internal development version of UPPAAL, containing the latest performance and language improvements.
 
 ### References
